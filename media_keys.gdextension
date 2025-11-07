@@ -1,0 +1,8 @@
+[configuration]
+
+entry_symbol = "media_keys_entry"
+compatibility_minimum = "4.5"
+
+[libraries]
+windows.debug.x86_64 = "media_keys/bin/media_keys.windows.debug.x86_64.dll"
+windows.release.x86_64 = "media_keys/bin/media_keys.windows.release.x86_64.dll"
